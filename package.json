@@ -35,7 +35,7 @@
 		"babel-loader": "^8.0.5",
 		"babel-plugin-transform-class-properties": "^6.24.1",
 		"bc-console": "0.0.2",
-		"css-loader": "^2.1.1",
+		"css-loader": "^7.1.4",
 		"dotenv-webpack": "^1.7.0",
 		"envfile": "^3.0.0",
 		"error-overlay-webpack-plugin": "^0.2.0",
